@@ -1,0 +1,23 @@
+location                              = "eastus"
+resource_group_name                   = "rg-tflab01"
+vnet_name                             = "vnet-tflab01"
+vnet_address_space                    = ["10.10.0.0/16"]
+subnet_name                           = "sub-tflab01"
+subnet_address_prefixes               = ["10.10.1.0/24"]
+public_ip_name                        = "pip-tflinux01"
+key_vault_name                        = "kv-tflab01"
+key_vault_name_suffix                 = "1974"
+assign_key_vault_secrets_officer_role = true
+vm_password_secret_name               = "vm-admin-password"
+vm_name                               = "tflinux01"
+vm_size                               = "Standard_B2s"
+vm_admin_username                     = "azureuser"
+vm_private_ip_allocation              = "Dynamic"
+nsg_name                              = "nsg-tflab01"
+allowed_ssh_source_cidr               = "IP_LOCAL/32"
+
+tags = {
+  environment = "lab"
+  project     = "LAB_ALE01"
+  managed_by  = "terraform"
+}

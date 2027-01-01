@@ -1,0 +1,33 @@
+# Diretorios e caches do Terraform
+**/.terraform/*
+
+# Arquivos de state e backups (nunca versionar)
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Arquivos de variaveis e backend reais (contem IPs, senhas ou contas pessoais)
+*.tfvars
+*.tfvars.json
+backend.hcl
+!*.tfvars.example
+!backend.hcl.example
+
+# Planos binarios (podem conter valores sensiveis resolvidos)
+*.tfplan
+tfplan
+
+# Overrides e configuracoes locais
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+
+providers.tf
